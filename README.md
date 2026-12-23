@@ -1,85 +1,26 @@
-<img width="100%" src="https://raw.githubusercontent.com/MuradRzazada/MuradRzazada/main/assets/header-pipeline.svg" alt="Murad Rzazada — Middle Backend Java Engineer" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <img src="./assets/header-light.svg" width="100%" alt="Murad Rzazada above a task board. A cursor labelled Murad drags a card from In progress to Done and the next one from To do to In progress.">
+</picture>
 
-<div align="center">
+I'm a developer in Baku. I build [TaskSense](https://tasksense.io), a project management tool with boards like the one above, at [MeikSense](https://meiksense.com). I also write Java for the mobile investment platform at **ABB Innovation**.
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=900&color=6366F1&center=true&vCenter=true&width=700&height=46&lines=Middle+Backend+Java+Engineer+%40+ABB+Innovation;Fintech+microservices+for+a+mobile+investment+platform;Java+21+%E2%80%A2+Spring+Boot+3.x+%E2%80%A2+Kafka+%E2%80%A2+PostgreSQL;US+%26+local+market+trading+flows%2C+end+to+end;Uptime%3A+7%2F24.+Coffee%3A+also+7%2F24." alt="What I do" />
+### Recent work, December 2026
 
-<br/>
+- [x] Workflow editor with a test mode for the rules
+- [x] Automation rules, including ones you run by hand from a task
+- [x] Space permissions and page restrictions in the knowledge base
+- [x] Velocity, burndown, version and epic reports
+- [ ] An MBA in IT Management at ASOIU
 
-<img src="https://img.shields.io/badge/Baku-Azerbaijan-0EA5E9?style=for-the-badge&logo=googlemaps&logoColor=white" />
-<img src="https://img.shields.io/badge/ABB%20Innovation-Fintech-6366F1?style=for-the-badge" />
-<img src="https://img.shields.io/badge/level-middle-A855F7?style=for-the-badge" />
-<img src="https://img.shields.io/badge/uptime-7%2F24-22C55E?style=for-the-badge" />
+### At ABB Innovation
 
-<img src="https://raw.githubusercontent.com/MuradRzazada/MuradRzazada/output/github-contribution-grid-snake-dark.svg" width="100%" alt="" />
+US and local market orders, the DriveWealth integration, a filter for stocks, ETFs and bonds, and cached currency rates for when a provider times out.
 
-</div>
+### Tools
 
----
+Go, PostgreSQL, TypeScript and React for TaskSense. Java 21, Spring Boot 3, Kafka, Camunda and Redis at ABB Innovation. Docker, Kubernetes, OpenShift, Jenkins and GitLab to ship it.
 
-```java
-@Service
-@Slf4j
-public class Murad {
-
-    private static final String ROLE = "Middle Backend Java Engineer @ ABB Innovation";
-
-    private final List<String> stack = List.of(
-            "Java 21", "Spring Boot 3.x", "Kafka", "PostgreSQL", "Redis", "Camunda", "OpenShift"
-    );
-
-    @Scheduled(cron = "0 * * * * *")          // 7/24
-    public void tick() {
-        coffee()
-            .thenApply(this::ship)
-            .exceptionally(e -> { log.warn("retrying tomorrow", e); return null; });
-    }
-}
-```
-
----
-
-### 🧭 Now
-
-- 🏦 **ABB Innovation** — backend Java microservices for the ABB mobile **investment platform**: portfolio, stock/bond detail, instrument filter, investment operations
-- 📈 **US & local market trading flows** — DriveWealth integration, idempotent sell-order processing, dividend/order accuracy, Tipranks analytics
-- 🔎 **Instrument filter service** — stock, ETF and bond filtering with dynamic query logic
-- 🛡️ **Resilience work** — fallback caching for currency rates on provider timeouts, ShedLock scheduler coordination, transaction recovery checks, Java 21 modernization, Snyk remediation
-- 🧑‍💼 **hr-system** — employees, squads, vacation flow (Java + TypeScript, Dockerised)
-- 🎓 **MBA, IT Management** @ ASOIU — IT governance, system design, infrastructure
-
-### 🛠️ Stack
-
-<div align="center">
-
-**Languages & Frameworks**<br/>
-<img src="https://skillicons.dev/icons?i=java,spring,hibernate,ts,js&perline=5" />
-
-**Data & Messaging**<br/>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,redis,mongodb,kafka&perline=5" />
-
-**Platform & Tooling**<br/>
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,git,gitlab,linux,maven,gradle,jenkins&perline=8" />
-
-</div>
-
-| | |
-|---|---|
-| **Architecture & APIs** | Microservices · REST · Apache Kafka · Camunda · Liquibase |
-| **Monitoring** | Dynatrace · Kibana |
-| **Testing** | JUnit 5 · Mockito |
-| **Ways of working** | Agile · Scrum · Kanban · Jira · Confluence |
-
-### 🤝 Connect
-
-<p align="center">
-  <a href="https://linkedin.com/in/murad-rzazada"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:rzazada.murad@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://instagram.com/muradrzazadaa"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-</p>
-
-<div align="center">
-<sub><i>// TODO: refactor this properly<br/>— committed 2024, still running in production, still making money</i></sub>
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:6366F1,100:4338CA&height=110&section=footer" alt="" />
+<a href="https://linkedin.com/in/murad-rzazada"><img src="./assets/linkedin.svg" height="40" alt="LinkedIn"></a>
+<a href="mailto:rzazada.murad@gmail.com"><img src="./assets/email.svg" height="40" alt="Email"></a>
+<a href="https://instagram.com/muradrzazadaa"><img src="./assets/instagram.svg" height="40" alt="Instagram"></a>
