@@ -1,85 +1,59 @@
-<img width="100%" src="https://raw.githubusercontent.com/MuradRzazada/MuradRzazada/main/assets/header-pipeline.svg" alt="Murad Rzazada — Middle Backend Java Engineer" />
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <img src="./assets/header-light.svg" width="100%" alt="Murad Rzazada beside a scrolling commit log with coloured branches: workflow editor, rules on pull requests, faster sprint reports, cached currency rates and more.">
+</picture>
+</p>
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=900&color=6366F1&center=true&vCenter=true&width=700&height=46&lines=Middle+Backend+Java+Engineer+%40+ABB+Innovation;Fintech+microservices+for+a+mobile+investment+platform;Java+21+%E2%80%A2+Spring+Boot+3.x+%E2%80%A2+Kafka+%E2%80%A2+PostgreSQL;US+%26+local+market+trading+flows%2C+end+to+end;Uptime%3A+7%2F24.+Coffee%3A+also+7%2F24." alt="What I do" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/Baku-Azerbaijan-0EA5E9?style=for-the-badge&logo=googlemaps&logoColor=white" />
-<img src="https://img.shields.io/badge/ABB%20Innovation-Fintech-6366F1?style=for-the-badge" />
-<img src="https://img.shields.io/badge/level-middle-A855F7?style=for-the-badge" />
-<img src="https://img.shields.io/badge/uptime-7%2F24-22C55E?style=for-the-badge" />
-
-<img src="https://raw.githubusercontent.com/MuradRzazada/MuradRzazada/output/github-contribution-grid-snake-dark.svg" width="100%" alt="" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/role-dark.svg">
+  <img src="./assets/role-light.svg" width="100%" alt="Software Engineer. Three branches lead to: ABB Innovation, fintech and investing. MeikSense, AI and developer tools. Baku, Azerbaijan, uptime 7/24, coffee too.">
+</picture>
 
 </div>
 
----
+### 🧩 What I'm building
 
-```java
-@Service
-@Slf4j
-public class Murad {
+**[MeikSense](https://meiksense.com)** builds AI and tools for the whole software lifecycle, from planning and testing to release. Its products cover API and UI testing, project management, engineering analytics and a private AI model.
 
-    private static final String ROLE = "Middle Backend Java Engineer @ ABB Innovation";
+**[TaskSense](https://tasksense.io)** is its project management platform. Teams use it to plan a backlog, run sprints on a board, track time and follow work from epic to task.
 
-    private final List<String> stack = List.of(
-            "Java 21", "Spring Boot 3.x", "Kafka", "PostgreSQL", "Redis", "Camunda", "OpenShift"
-    );
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/flow-dark.svg">
+  <img src="./assets/flow-light.svg" width="100%" alt="An animated workflow, as in the TaskSense editor. A task moves from To do to In progress to Review, goes back once when changes are requested, then reaches Done after the tests pass.">
+</picture>
+</p>
 
-    @Scheduled(cron = "0 * * * * *")          // 7/24
-    public void tick() {
-        coffee()
-            .thenApply(this::ship)
-            .exceptionally(e -> { log.warn("retrying tomorrow", e); return null; });
-    }
-}
-```
+My part is in Go, PostgreSQL and React:
 
----
-
-### 🧭 Now
-
-- 🏦 **ABB Innovation** — backend Java microservices for the ABB mobile **investment platform**: portfolio, stock/bond detail, instrument filter, investment operations
-- 📈 **US & local market trading flows** — DriveWealth integration, idempotent sell-order processing, dividend/order accuracy, Tipranks analytics
-- 🔎 **Instrument filter service** — stock, ETF and bond filtering with dynamic query logic
-- 🛡️ **Resilience work** — fallback caching for currency rates on provider timeouts, ShedLock scheduler coordination, transaction recovery checks, Java 21 modernization, Snyk remediation
-- 🧑‍💼 **hr-system** — employees, squads, vacation flow (Java + TypeScript, Dockerised)
-- 🎓 **MBA, IT Management** @ ASOIU — IT governance, system design, infrastructure
+- A visual workflow editor with a test mode
+- Automation rules that react to task changes and pull requests
+- Jira sync, sprint reports and an MCP server for AI assistants
 
 ### 🛠️ Stack
 
-<div align="center">
-
-**Languages & Frameworks**<br/>
-<img src="https://skillicons.dev/icons?i=java,spring,hibernate,ts,js&perline=5" />
-
-**Data & Messaging**<br/>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,redis,mongodb,kafka&perline=5" />
-
-**Platform & Tooling**<br/>
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,git,gitlab,linux,maven,gradle,jenkins&perline=8" />
-
-</div>
-
-| | |
-|---|---|
-| **Architecture & APIs** | Microservices · REST · Apache Kafka · Camunda · Liquibase |
-| **Monitoring** | Dynatrace · Kibana |
-| **Testing** | JUnit 5 · Mockito |
-| **Ways of working** | Agile · Scrum · Kanban · Jira · Confluence |
-
-### 🤝 Connect
-
-<p align="center">
-  <a href="https://linkedin.com/in/murad-rzazada"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:rzazada.murad@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://instagram.com/muradrzazadaa"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+  <img src="./assets/stack-light.svg" width="100%" alt="Stack. Languages: Java, Spring, Hibernate, Go, TypeScript, JavaScript, React. Data: PostgreSQL, MySQL, Redis, MongoDB, Kafka. Platform: Docker, Kubernetes, Git, GitLab, Linux, Maven, Gradle, Jenkins.">
+</picture>
 </p>
+
+**Architecture:** microservices, REST, Kafka, Camunda, Liquibase, OpenShift<br>
+**Testing:** JUnit 5, Mockito, Playwright<br>
+**Monitoring:** Dynatrace, Kibana<br>
+**AI tooling:** MCP<br>
+**Ways of working:** Agile, Scrum, Kanban, TaskSense, Knowledge base
+
+### 🎓 Education
+
+MBA in IT Management at ASOIU, in progress.
 
 <div align="center">
 <sub><i>// TODO: refactor this properly<br/>— committed 2024, still running in production, still making money</i></sub>
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:6366F1,100:4338CA&height=110&section=footer" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0A7D4F,50:0B63F6,100:C2189B&height=110&section=footer" alt="" />
