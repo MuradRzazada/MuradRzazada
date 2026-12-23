@@ -1,7 +1,9 @@
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
   <img src="./assets/header-light.svg" width="100%" alt="Murad Rzazada above a task board. A cursor labelled Murad drags a card from In progress to Done and the next one from To do to In progress.">
 </picture>
+</p>
 
 I'm a developer in Baku. I build [TaskSense](https://tasksense.io), a project management tool with boards like the one above, at [MeikSense](https://meiksense.com). I also write Java for the mobile investment platform at **ABB Innovation**.
 
